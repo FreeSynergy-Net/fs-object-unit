@@ -10,3 +10,5 @@
 - [ ] 28.12. The names and symbols become text objects of the text module (today English and German words in the data file).
 - [ ] 28.12. Preferred units per person (a settings profile) choose the unit a quantity is SHOWN in; the stored value stays as entered.
 - [ ] 28.12. Marketplace and resources: a unit they name that the catalog lacks is a new entry in `data/units.toml`, never code.
+- [ ] 28.12. More units later come as a data package read beside the shipped catalog (`data/units.toml` is compiled in), so a new unit needs no release of this crate.
+- [ ] 28.12. `name_de` goes away in the text-object wave (a text object holds all languages); no second per-language key is added meanwhile.
