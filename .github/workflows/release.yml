@@ -1,0 +1,27 @@
+# Release of the library fs-object-unit on a version tag (pure library: no binaries, no packages, no signature; the Pre-release notes are the CHANGELOG section of the tag; fs-release caller, pinned).
+name: release
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    # the called workflow can only have the rights its caller grants, and GitHub refuses the whole run at startup when a job of it asks for more than the caller gives:
+    # the central release.yml (all its kinds, its nested _release-* workflows) asks for contents: write (the release), actions: read (the check run of the tag),
+    # id-token: write + attestations: write (the attestation of the files) and packages: write (the container job). Test: crates/fs-release/tests/workflows_caller_permissions.rs
+    permissions:
+      actions: read
+      contents: write
+      id-token: write
+      attestations: write
+      packages: write
+    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@dc5b3f96d69c4a6cdc77d0e87e289c9be9a0744b
+    with:
+      kind: library                  # library mode must be asked for; an empty `binaries` without it is an error (no silent release without packages)
+      # binaries stays EMPTY
+      name: fs-object-unit            # release title "<name> <tag>" (default - repository name)
+      # working-directory: "."
+      # dry-run: false

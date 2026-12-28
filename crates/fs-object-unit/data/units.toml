@@ -1,0 +1,592 @@
+# The unit catalog of the core: UN/ECE Recommendation 20 codes with their dimension and an exact factor to the base unit of the
+# dimension. `factor` and `offset` are exact decimals (`0.45359237`) or a fraction of two (`1/3`): base = amount * factor + offset.
+# Durations are `fs-core-time` spans, not units here: a catalog with a dimension `time` is refused.
+# A dimension holds the units that convert into each other; a unit that counts a different thing is its own dimension.
+# Names and symbols are English words today; they become text objects of the text module (card).
+version = "0.1"
+
+[[unit]]
+code = "KGM"
+dimension = "mass"
+name = "kilogram"
+name_de = "Kilogramm"
+symbol = "kg"
+factor = "1"
+
+[[unit]]
+code = "GRM"
+dimension = "mass"
+name = "gram"
+name_de = "Gramm"
+symbol = "g"
+factor = "0.001"
+
+[[unit]]
+code = "MGM"
+dimension = "mass"
+name = "milligram"
+name_de = "Milligramm"
+symbol = "mg"
+factor = "0.000001"
+
+[[unit]]
+code = "LBR"
+dimension = "mass"
+name = "pound"
+name_de = "Pfund (angloamerikanisch)"
+symbol = "lb"
+factor = "0.45359237"
+
+[[unit]]
+code = "ONZ"
+dimension = "mass"
+name = "ounce"
+name_de = "Unze"
+symbol = "oz"
+factor = "0.028349523125"
+
+[[unit]]
+code = "LTR"
+dimension = "volume"
+name = "litre"
+name_de = "Liter"
+symbol = "l"
+factor = "1"
+
+[[unit]]
+code = "MLT"
+dimension = "volume"
+name = "millilitre"
+name_de = "Milliliter"
+symbol = "ml"
+factor = "0.001"
+
+[[unit]]
+code = "CLT"
+dimension = "volume"
+name = "centilitre"
+name_de = "Zentiliter"
+symbol = "cl"
+factor = "0.01"
+
+[[unit]]
+code = "DLT"
+dimension = "volume"
+name = "decilitre"
+name_de = "Deziliter"
+symbol = "dl"
+factor = "0.1"
+
+[[unit]]
+code = "MTR"
+dimension = "length"
+name = "metre"
+name_de = "Meter"
+symbol = "m"
+factor = "1"
+
+[[unit]]
+code = "MMT"
+dimension = "length"
+name = "millimetre"
+name_de = "Millimeter"
+symbol = "mm"
+factor = "0.001"
+
+[[unit]]
+code = "CMT"
+dimension = "length"
+name = "centimetre"
+name_de = "Zentimeter"
+symbol = "cm"
+factor = "0.01"
+
+[[unit]]
+code = "KMT"
+dimension = "length"
+name = "kilometre"
+name_de = "Kilometer"
+symbol = "km"
+factor = "1000"
+
+[[unit]]
+code = "INH"
+dimension = "length"
+name = "inch"
+name_de = "Zoll"
+symbol = "in"
+factor = "0.0254"
+
+[[unit]]
+code = "FOT"
+dimension = "length"
+name = "foot"
+name_de = "Fuß"
+symbol = "ft"
+factor = "0.3048"
+
+[[unit]]
+code = "KEL"
+dimension = "temperature"
+name = "kelvin"
+name_de = "Kelvin"
+symbol = "K"
+factor = "1"
+
+[[unit]]
+code = "CEL"
+dimension = "temperature"
+name = "degree Celsius"
+name_de = "Grad Celsius"
+symbol = "°C"
+factor = "1"
+offset = "273.15"
+
+[[unit]]
+code = "FAH"
+dimension = "temperature"
+name = "degree Fahrenheit"
+name_de = "Grad Fahrenheit"
+symbol = "°F"
+factor = "5/9"
+offset = "45967/180"
+
+[[unit]]
+code = "G21"
+dimension = "volume"
+name = "cup (US)"
+name_de = "Tasse (US)"
+symbol = "cup"
+factor = "236.5882365/1000"
+
+[[unit]]
+code = "G24"
+dimension = "volume"
+name = "tablespoon (US)"
+name_de = "Esslöffel (US)"
+symbol = "tbsp"
+factor = "14.78676478125/1000"
+
+[[unit]]
+code = "G25"
+dimension = "volume"
+name = "teaspoon (US)"
+name_de = "Teelöffel (US)"
+symbol = "tsp"
+factor = "4.92892159375/1000"
+
+[[unit]]
+code = "C62"
+dimension = "one"
+name = "one"
+name_de = "Eins"
+symbol = "1"
+factor = "1"
+
+[[unit]]
+code = "H87"
+dimension = "piece"
+name = "piece"
+name_de = "Stück"
+symbol = "pc"
+factor = "1"
+
+[[unit]]
+code = "TNE"
+dimension = "mass"
+name = "tonne"
+name_de = "Tonne"
+symbol = "t"
+factor = "1000"
+
+[[unit]]
+code = "STI"
+dimension = "mass"
+name = "stone (UK)"
+name_de = "Stone (UK)"
+symbol = "st"
+factor = "6.35029318"
+
+[[unit]]
+code = "CTM"
+dimension = "mass"
+name = "metric carat"
+name_de = "metrisches Karat"
+symbol = "ct"
+factor = "0.0002"
+
+[[unit]]
+code = "MTQ"
+dimension = "volume"
+name = "cubic metre"
+name_de = "Kubikmeter"
+symbol = "m³"
+factor = "1000"
+
+[[unit]]
+code = "CMQ"
+dimension = "volume"
+name = "cubic centimetre"
+name_de = "Kubikzentimeter"
+symbol = "cm³"
+factor = "0.001"
+
+[[unit]]
+code = "HLT"
+dimension = "volume"
+name = "hectolitre"
+name_de = "Hektoliter"
+symbol = "hl"
+factor = "100"
+
+[[unit]]
+code = "GLL"
+dimension = "volume"
+name = "gallon (US)"
+name_de = "Gallone (US)"
+symbol = "gal"
+factor = "3.785411784"
+
+[[unit]]
+code = "QTL"
+dimension = "volume"
+name = "quart (US liquid)"
+name_de = "Quart (US, flüssig)"
+symbol = "qt"
+factor = "0.946352946"
+
+[[unit]]
+code = "PTL"
+dimension = "volume"
+name = "pint (US liquid)"
+name_de = "Pint (US, flüssig)"
+symbol = "pt"
+factor = "0.473176473"
+
+[[unit]]
+code = "OZA"
+dimension = "volume"
+name = "fluid ounce (US)"
+name_de = "Flüssigunze (US)"
+symbol = "fl oz"
+factor = "29.5735295625/1000"
+
+[[unit]]
+code = "GLI"
+dimension = "volume"
+name = "gallon (UK)"
+name_de = "Gallone (UK)"
+symbol = "gal"
+factor = "4.54609"
+
+[[unit]]
+code = "PTI"
+dimension = "volume"
+name = "pint (UK)"
+name_de = "Pint (UK)"
+symbol = "pt"
+factor = "0.56826125"
+
+[[unit]]
+code = "OZI"
+dimension = "volume"
+name = "fluid ounce (UK)"
+name_de = "Flüssigunze (UK)"
+symbol = "fl oz"
+factor = "28.4130625/1000"
+
+[[unit]]
+code = "DMT"
+dimension = "length"
+name = "decimetre"
+name_de = "Dezimeter"
+symbol = "dm"
+factor = "0.1"
+
+[[unit]]
+code = "4H"
+dimension = "length"
+name = "micrometre"
+name_de = "Mikrometer"
+symbol = "µm"
+factor = "0.000001"
+
+[[unit]]
+code = "YRD"
+dimension = "length"
+name = "yard"
+name_de = "Yard"
+symbol = "yd"
+factor = "0.9144"
+
+[[unit]]
+code = "SMI"
+dimension = "length"
+name = "mile (statute)"
+name_de = "Meile"
+symbol = "mi"
+factor = "1609.344"
+
+[[unit]]
+code = "MTK"
+dimension = "area"
+name = "square metre"
+name_de = "Quadratmeter"
+symbol = "m²"
+factor = "1"
+
+[[unit]]
+code = "CMK"
+dimension = "area"
+name = "square centimetre"
+name_de = "Quadratzentimeter"
+symbol = "cm²"
+factor = "0.0001"
+
+[[unit]]
+code = "KMK"
+dimension = "area"
+name = "square kilometre"
+name_de = "Quadratkilometer"
+symbol = "km²"
+factor = "1000000"
+
+[[unit]]
+code = "HAR"
+dimension = "area"
+name = "hectare"
+name_de = "Hektar"
+symbol = "ha"
+factor = "10000"
+
+[[unit]]
+code = "ACR"
+dimension = "area"
+name = "acre"
+name_de = "Acre"
+symbol = "ac"
+factor = "4046.8564224"
+
+[[unit]]
+code = "FTK"
+dimension = "area"
+name = "square foot"
+name_de = "Quadratfuß"
+symbol = "ft²"
+factor = "0.09290304"
+
+[[unit]]
+code = "INK"
+dimension = "area"
+name = "square inch"
+name_de = "Quadratzoll"
+symbol = "in²"
+factor = "0.00064516"
+
+[[unit]]
+code = "JOU"
+dimension = "energy"
+name = "joule"
+name_de = "Joule"
+symbol = "J"
+factor = "1"
+
+[[unit]]
+code = "KJO"
+dimension = "energy"
+name = "kilojoule"
+name_de = "Kilojoule"
+symbol = "kJ"
+factor = "1000"
+
+[[unit]]
+code = "WHR"
+dimension = "energy"
+name = "watt hour"
+name_de = "Wattstunde"
+symbol = "Wh"
+factor = "3600"
+
+[[unit]]
+code = "KWH"
+dimension = "energy"
+name = "kilowatt hour"
+name_de = "Kilowattstunde"
+symbol = "kWh"
+factor = "3600000"
+
+[[unit]]
+code = "WTT"
+dimension = "power"
+name = "watt"
+name_de = "Watt"
+symbol = "W"
+factor = "1"
+
+[[unit]]
+code = "KWT"
+dimension = "power"
+name = "kilowatt"
+name_de = "Kilowatt"
+symbol = "kW"
+factor = "1000"
+
+[[unit]]
+code = "PAL"
+dimension = "pressure"
+name = "pascal"
+name_de = "Pascal"
+symbol = "Pa"
+factor = "1"
+
+[[unit]]
+code = "KPA"
+dimension = "pressure"
+name = "kilopascal"
+name_de = "Kilopascal"
+symbol = "kPa"
+factor = "1000"
+
+[[unit]]
+code = "BAR"
+dimension = "pressure"
+name = "bar"
+name_de = "Bar"
+symbol = "bar"
+factor = "100000"
+
+[[unit]]
+code = "MTS"
+dimension = "speed"
+name = "metre per second"
+name_de = "Meter pro Sekunde"
+symbol = "m/s"
+factor = "1"
+
+[[unit]]
+code = "KMH"
+dimension = "speed"
+name = "kilometre per hour"
+name_de = "Kilometer pro Stunde"
+symbol = "km/h"
+factor = "5/18"
+
+[[unit]]
+code = "AD"
+dimension = "data"
+name = "byte"
+name_de = "Byte"
+symbol = "B"
+factor = "1"
+
+[[unit]]
+code = "2P"
+dimension = "data"
+name = "kilobyte"
+name_de = "Kilobyte"
+symbol = "kB"
+factor = "1000"
+
+[[unit]]
+code = "4L"
+dimension = "data"
+name = "megabyte"
+name_de = "Megabyte"
+symbol = "MB"
+factor = "1000000"
+
+[[unit]]
+code = "E34"
+dimension = "data"
+name = "gigabyte"
+name_de = "Gigabyte"
+symbol = "GB"
+factor = "1000000000"
+
+[[unit]]
+code = "E35"
+dimension = "data"
+name = "terabyte"
+name_de = "Terabyte"
+symbol = "TB"
+factor = "1000000000000"
+
+[[unit]]
+code = "P1"
+dimension = "one"
+name = "percent"
+name_de = "Prozent"
+symbol = "%"
+factor = "1/100"
+
+[[unit]]
+code = "DZN"
+dimension = "piece"
+name = "dozen"
+name_de = "Dutzend"
+symbol = "dz"
+factor = "12"
+
+[[unit]]
+code = "PR"
+dimension = "piece"
+name = "pair"
+name_de = "Paar"
+symbol = "pr"
+factor = "2"
+
+[[unit]]
+code = "XBX"
+dimension = "box"
+name = "box"
+name_de = "Schachtel"
+symbol = "box"
+factor = "1"
+
+[[unit]]
+code = "XPK"
+dimension = "package"
+name = "package"
+name_de = "Packung"
+symbol = "pk"
+factor = "1"
+
+[[unit]]
+code = "XBG"
+dimension = "bag"
+name = "bag"
+name_de = "Beutel"
+symbol = "bag"
+factor = "1"
+
+[[unit]]
+code = "XBO"
+dimension = "bottle"
+name = "bottle"
+name_de = "Flasche"
+symbol = "btl"
+factor = "1"
+
+[[unit]]
+code = "XCN"
+dimension = "can"
+name = "can"
+name_de = "Dose"
+symbol = "can"
+factor = "1"
+
+[[unit]]
+code = "XJR"
+dimension = "jar"
+name = "jar"
+name_de = "Glas"
+symbol = "jar"
+factor = "1"
+
+[[unit]]
+code = "XCR"
+dimension = "crate"
+name = "crate"
+name_de = "Kiste"
+symbol = "crate"
+factor = "1"
