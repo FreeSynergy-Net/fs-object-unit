@@ -79,6 +79,7 @@ dependencies = [
 [[package]]
 name = "fs-object"
 version = "0.9.0"
+source = "git+https://github.com/FreeSynergy-Net/fs-core-object?rev=fc7c33b9db9a38c87f7929a5646581e46def2c17#fc7c33b9db9a38c87f7929a5646581e46def2c17"
 dependencies = [
  "fs-core-time",
  "fs-core-value",
@@ -89,6 +90,7 @@ dependencies = [
 [[package]]
 name = "fs-object-amount"
 version = "0.1.0"
+source = "git+https://github.com/FreeSynergy-Net/fs-object-amount?rev=10a5c99b8b80f8ae3a3d71726ab648eb5c3b3939#10a5c99b8b80f8ae3a3d71726ab648eb5c3b3939"
 dependencies = [
  "fs-object",
 ]
@@ -275,7 +277,3 @@ name = "winnow"
 version = "1.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef"
-
-[[patch.unused]]
-name = "fs-object-quantity"
-version = "0.1.0"
