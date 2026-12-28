@@ -31,7 +31,8 @@ impl Fraction {
     };
 
     pub(crate) fn new(numerator: i128, denominator: i128) -> Option<Self> {
-        if denominator == 0 {
+        // the most negative number has no positive twin: gcd (abs) and the sign flip would overflow, so it is a refusal
+        if denominator == 0 || numerator == i128::MIN || denominator == i128::MIN {
             return None;
         }
         let sign = if denominator < 0 { -1 } else { 1 };
@@ -121,5 +122,19 @@ impl Fraction {
             _ => quotient,
         };
         Amount::from_parts(i64::try_from(rounded).ok()?, scale).ok()
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::Fraction;
+
+    #[test]
+    fn the_most_negative_number_is_refused_not_a_panic() {
+        assert!(Fraction::new(i128::MIN, 1).is_none());
+        assert!(Fraction::new(1, i128::MIN).is_none());
+        assert!(Fraction::new(i128::MIN, -1).is_none());
+        assert!(Fraction::new(1, 0).is_none());
+        assert_eq!(Fraction::new(2, -4), Fraction::new(-1, 2));
     }
 }
