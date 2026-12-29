@@ -2,7 +2,7 @@
 //!
 //! Pattern: Template method with a sealed call - the kind brings its check, only the contract (`Object::make`) calls it.
 
-use fs_object::{AiCeiling, CheckToken, Declared, Kind, Marking, Sight};
+use fs_core_objects::{AiCeiling, CheckToken, Declared, Kind, Marking, Sight};
 
 use crate::{UnitProblem, UnitRef};
 

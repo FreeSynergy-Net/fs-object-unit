@@ -13,7 +13,7 @@ categories = ["parser-implementations"]
 
 [dependencies]
 # The object contract: the kind implements `Kind`, the contract makes the object.
-fs-object = { version = "0.9.0", registry = "freesynergy" }
+fs-core-objects = { version = "0.11.0", registry = "freesynergy" }
 # The exact decimal the conversions read and write.
 fs-object-amount = { version = "0.1.0", registry = "freesynergy" }
 # The foreign TOML reader (used unchanged) for the catalog data.
