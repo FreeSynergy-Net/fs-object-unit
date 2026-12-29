@@ -20,11 +20,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: FreeSynergy-Net/fs-tool-release/actions/setup-rust@dc5b3f96d69c4a6cdc77d0e87e289c9be9a0744b
+      - uses: FreeSynergy-Net/fs-tool-release/actions/setup-rust@20f5a8d9a50ff5f8c87a7b9b72dcf3d6b15b680f
         with:
           cache-key: semver
       - name: semver fs-object-email-address
-        uses: FreeSynergy-Net/fs-tool-release/actions/semver-baseline@dc5b3f96d69c4a6cdc77d0e87e289c9be9a0744b
+        uses: FreeSynergy-Net/fs-tool-release/actions/semver-baseline@20f5a8d9a50ff5f8c87a7b9b72dcf3d6b15b680f
         with:
           package: fs-object-email-address
           version: "0.1.0"
